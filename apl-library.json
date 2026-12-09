@@ -1,20 +1,20 @@
 {
-  "name": "amorphgen",
-  "package": "amorphgen",
-  "version": "1.0.0",
-  "title": "مكتبة amorphgen — مكتبة amorphgen للغة APL للغة APL",
-  "description": "مكتبة amorphgen للغة APL. كلمات عربية للغة APL تلف حزمة amorphgen.",
-  "entry": "amorphgen_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "amorphgen"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "amorphgen"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-amorphgen"
+ "name": "amorphgen",
+ "package": "amorphgen",
+ "version": "1.0.0",
+ "title": "مكتبة amorphgen للغة APL",
+ "description": "مكتبة amorphgen للغة APL. كلمات عربية للغة APL تلف حزمة amorphgen.",
+ "entry": "amorphgen_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "amorphgen"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "amorphgen"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-amorphgen"
 }

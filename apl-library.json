@@ -3,7 +3,7 @@
  "package": "amorphgen",
  "version": "1.0.0",
  "title": "مكتبة amorphgen للغة APL",
- "description": "مكتبة amorphgen للغة APL. كلمات عربية للغة APL تلف حزمة amorphgen.",
+ "description": "توليد بنى غير متبلورة بأسماء عربية: محاكاة الصهر والتبريد، وتحليل التنسيق الذري.",
  "entry": "amorphgen_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
